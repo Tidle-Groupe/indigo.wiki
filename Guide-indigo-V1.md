@@ -4,3 +4,5 @@ Indigo est un framework léger open source pour faciliter la construction de sit
 L'avantage d'indigo est qu'il permet de faire tourner le site complètement en local avec ses bases de données, et ses différents domaines pour les apis, le site principal et les assets avec une actualisation automatique des fichiers en cas de changement dans les sources du projet pour un rendu en temps réel.
 
 Indigo est conçu pour fonctionner en html, css, js, po (language déclaratif propre) et en php pour le routage.
+
+### [Installation ->](https://github.com/Tidle-Groupe/indigo/wiki/Installation-indigo-V1)
