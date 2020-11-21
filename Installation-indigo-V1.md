@@ -1,7 +1,7 @@
 # Installation indigo
 ## Dépendances
 Indigo nécessite l'installation de plusieurs dépendances, reportez-vous à leur procédure d'installation pour votre système d'exploitation :
-* [Node.js](https://nodejs.org) >=12
+* [Node.js](https://nodejs.org) >=10
 * npm >=6
 * [Docker](https://www.docker.com) >=8
 
